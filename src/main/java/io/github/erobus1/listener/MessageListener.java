@@ -31,7 +31,7 @@ public class MessageListener extends ListenerAdapter {
         TextChannel skrimChannel;
         String content = event.getMessage().getContentRaw();
         final String CATEGORY = Main.getEnv().get("CATEGORY");
-        final Pattern PATTERN = Pattern.compile("https:\\/\\/[a-zA-Z0-9\\.]+(:[0-9]+)?\\/games\\/[0-9]+");
+        final Pattern PATTERN = Pattern.compile("https?:\\/\\/[a-zA-Z0-9\\.]+(:[0-9]+)?\\/games\\/[0-9]+");
 
         Matcher matcher = PATTERN.matcher(content);
         if (!matcher.find()) return;
